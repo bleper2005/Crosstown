@@ -1,0 +1,20 @@
+CROSSTOWN: TERMS
+
+You may download and play this game for free, share the unchanged download with others for free,
+and publish pictures and videos of it, including ones that earn money.
+
+You may not sell it, pass it off as your own, or take the Unreal Engine parts out of it for use in
+something else.
+
+The game is provided "as is" and "as available". Its maker, Epic Games and everyone else whose work
+is part of it give no warranties or conditions of any kind, express or implied, including of
+merchantability, fitness for a particular purpose, title and non-infringement, and are not liable
+for any damages or loss arising from the game or from the Unreal Engine technology in it, as far as
+the law allows.
+
+Crosstown uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc.
+in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+Cars, makes, shops, adverts and people in this game are invented. The game is not connected with or
+endorsed by the City of New York or any carmaker. Race here, not on real streets.
